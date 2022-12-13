@@ -7,3 +7,6 @@ _O filme foi um sucesso de bilheteria, estreando com US$ 49 milhões no seu prim
 
 # Recepção
 _Assim como seu antecessor, o filme também foi aclamado mundialmente pela crítica. O portal agregador de críticasRotten Tomatoes relata que 92% dos críticas deram uma crítica positiva para o filme, com base nas avaliações de 180 críticos profissionais. O consenso dos críticos é: "Emocionante, emocionalmente ressonante e lindamente animado, How to Train Your Dragon 2 se baseia nos sucessos de seu antecessor da mesma maneira que uma sequência".[9] No Metacritic, o filme tem uma classificação média ponderada de 76/100, com base em 44 avaliações de críticos, indicado "críticas geralmente favoráveis".
+
+# Musicas
+O Filme teve só duas musicas mas foi o suficiente para entreter o publico, as musicas são: [For the Dancing and the Dreaming with Lyrics] (https://www.youtube.com/watch?v=sLcrxhE_xQw) Canção de Craig Ferguson, Gerard Butler e Mary Jane Wells e [Where No One Goes (HTTYD 2 OFFICIAL SOUNDTRACK)](https://www.youtube.com/watch?v=HHOwYqxBbWU) Canção de Jón Þór Birgisson.
